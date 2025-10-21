@@ -1,0 +1,24 @@
+{
+  "name": "flashcards",
+  "version": "1.0.0",
+  "description": "simple flashcard application",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "electron ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xClaudiaArias/flashcards.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/xClaudiaArias/flashcards/issues"
+  },
+  "homepage": "https://github.com/xClaudiaArias/flashcards#readme",
+  "dependencies": {
+    "electron": "^38.3.0"
+  }
+}
