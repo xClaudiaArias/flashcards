@@ -9,7 +9,8 @@ function createWindow() {
         height: 600,
         backgroundColor: "#fff",
         webPreferences: {
-            preload: path.join(__dirname, 'renderer.js')
+            nodeIntegration: true,
+            contextIsolation: false
         }
     })
 

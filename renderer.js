@@ -28,8 +28,10 @@ window.addEventListener("DOMContentLoaded", () => {
         const term = termInput.value.trim();
         const definition = definitionInput.value.trim()
 
+        console.log('Saving card: ', { term, definition })
+
         if (term && definition) {
-            const newCard = {term, definition}
+            const newCard = { term, definition }
             flashcards.push(newCard)
             renderCards();
             modal.classList.add('hidden');
@@ -40,17 +42,17 @@ window.addEventListener("DOMContentLoaded", () => {
         }
     })
 
-    const renderCards = () => {
+    function renderCards() {
         flashcardsContainer.innerHTML = '';
         flashcards.forEach((card, index) => {
             const cardDiv = document.createElement('div');
             cardDiv.classList.add('flashcard');
-            cardDiv.innerHTML = 
-                `<div class="card-inner">
-                        <div class="card-front">${card.term}</div>
-                        <div class="card-back">${card.definition}</div>
+            cardDiv.innerHTML = `
+                <div class="card-inner">
+                    <div class="card-front">${card.term}</div>
+                    <div class="card-back">${card.definition}</div>
                 </div>
-                `
+                `;
 
                 cardDiv.addEventListener('click', () => {
                     cardDiv.classList.toggle('flipped')

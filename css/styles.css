@@ -70,6 +70,7 @@ button:hover {
     height: 140px;
     perspective: 800px;
     cursor: pointer;
+    position: relative;
 }
 
 .card-inner {
@@ -98,14 +99,19 @@ button:hover {
     padding: 1rem;
     font-size: 1rem;
     text-align: center;
+}
+
+.card-front {
     background: white;
+    color: black;
 }
 
 .card-back {
     background: var(--accent);
     color: white;
-    transform: rotateY('180deg');
+    transform: rotateY(180deg);
 }
+
 
 .modal {
     position: fixed;
