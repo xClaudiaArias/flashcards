@@ -19,7 +19,21 @@
         </div>
 
         <div id="flashcards" class="flashcard-grid">
-            <p class="placeholder">Your flashcards will appear here.</p>
+        </div>
+
+        <!-- modal for new card  -->
+        <div id="modal" class="modal hidden">
+            <div class="modal-content">
+                <h2>Add Flashcard</h2>
+                <input type="text" name="term" id="term" placeholder="term" />
+                <textarea name="definition" id="definition" placeholder="definition">
+
+                </textarea>
+                <div class="modal-buttons">
+                    <button id="save-card">Save</button>
+                    <button id="close-modal">Cancel</button>
+                </div>
+            </div>
         </div>
     </main>
 
