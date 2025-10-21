@@ -1,0 +1,71 @@
+:root {
+    --bg: #fff;
+    --text: #000;
+    --accent: tomato;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+}
+
+header {
+    background-color: var(--accent);
+    width: 100%;
+    text-align: center;
+    color: white;
+    padding: 1rem 0;
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+}
+
+main {
+    padding: 2rem;
+    width: 80%;
+}
+
+.buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-bottom: 2rem;
+}
+
+button {
+    background: none;
+    border: 2px solid var(--accent);
+    color: var(--accent);
+    padding: 0.7rem 1.2rem;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: all 0.2 ease;
+}
+
+button:hover {
+    background: var(--accent);
+    color: white;
+}
+
+.flashcard-grid {
+    border: 1px dashed var(--accent);
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.placeholder {
+    color: #777;
+    font-style: italic;
+}
